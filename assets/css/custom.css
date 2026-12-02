@@ -1,0 +1,334 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap");
+
+
+
+:root {
+  --default-font: "Nunito", "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --heading-font: "Playfair Display", Georgia, serif;
+  --nav-font: "Montserrat", "Poppins", sans-serif;
+
+
+  --accent-color: #22d3a5;
+  --background-color: #060a09;
+  --surface-color: #131a18;
+  --nav-hover-color: #22d3a5;
+  --nav-dropdown-hover-color: #22d3a5;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.25;
+}
+
+
+h1 { font-size: 2.6rem;  font-weight: 800; letter-spacing: -0.5px; color: #ffffff; }
+h2 { font-size: 2.1rem;  font-weight: 700; letter-spacing: -0.3px; color: #ffffff; }
+h3 { font-size: 1.7rem;  font-weight: 700; font-style: italic; color: #d8fff3; }
+h4 { font-family: "Montserrat", sans-serif; font-size: 1.3rem;  font-weight: 600; letter-spacing: 0.5px; color: #d8fff3; }
+h5 { font-family: "Montserrat", sans-serif; font-size: 1.1rem;  font-weight: 600; letter-spacing: 0.5px; color: #7ff0cf; }
+h6 { font-family: "Montserrat", sans-serif; font-size: 0.95rem; font-weight: 600; letter-spacing: 1.5px; color: #7ff0cf; text-transform: uppercase; }
+
+
+.hero h2 {
+  font-size: 3.6rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .hero h2 { font-size: 2rem; }
+}
+
+.section-title div {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.page-title .heading h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.about .content h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.resume .resume-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.services .service-item h3 {
+  font-size: 1.4rem;
+}
+
+.resume .resume-item h4 {
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.skills .progress .skill,
+.stats .stats-item p {
+  font-family: var(--nav-font);
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+  font-weight: 400;
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
+}
+
+
+
+.btn,
+button[type=submit],
+.contact .php-email-form button[type=submit] {
+  font-family: var(--nav-font);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 12px 34px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--accent-color), transparent 75%);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover,
+button[type=submit]:hover,
+.contact .php-email-form button[type=submit]:hover {
+  background: color-mix(in srgb, var(--accent-color), white 20%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--accent-color), transparent 65%);
+}
+
+.btn:active,
+button[type=submit]:active,
+.contact .php-email-form button[type=submit]:active {
+  background: color-mix(in srgb, var(--accent-color), black 15%);
+  transform: translateY(0) scale(0.97);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.btn:focus-visible,
+button[type=submit]:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--accent-color), white 30%);
+  outline-offset: 3px;
+}
+
+
+p a,
+.about li a,
+.resume li a {
+  color: var(--accent-color);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent-color), transparent 60%);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+p a:hover,
+.about li a:hover,
+.resume li a:hover {
+  color: #7ff0cf;
+  text-decoration-color: currentColor;
+}
+
+p a:active,
+.about li a:active,
+.resume li a:active {
+  color: color-mix(in srgb, var(--accent-color), black 20%);
+}
+
+a:focus-visible {
+  outline: 2px dashed var(--accent-color);
+  outline-offset: 3px;
+}
+
+
+
+section.about,
+section.resume,
+section.portfolio {
+  padding: 80px 0;                       
+}
+
+/* Apie */
+.about .content h2 {
+  margin-bottom: 1.25rem;
+}
+
+.about .content ul li {
+  margin-bottom: 14px;                   
+  padding: 4px 0;
+}
+
+/* Patirtis */
+.resume .resume-title {
+  margin-top: 28px;                     
+  margin-bottom: 24px;                 
+}
+
+.resume .resume-item {
+  padding: 0 0 28px 28px;                
+}
+
+.resume .resume-item ul li {
+  padding-bottom: 6px;                  
+}
+
+/* Atlikti darbai */
+.portfolio .portfolio-filters {
+  margin: 0 auto 32px auto;              
+}
+
+.portfolio .portfolio-filters li {
+  margin: 0 14px 6px;                    
+  padding: 4px 2px;
+}
+
+@media (max-width: 575px) {
+  .portfolio .portfolio-filters li {
+    margin: 0 6px 6px;
+  }
+}
+
+.portfolio .portfolio-content .portfolio-info {
+  padding: 20px;                         /* buvo 15px */
+}
+
+
+.about img {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* Statistika */
+.stats .stats-item {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--accent-color), transparent 92%);
+}
+
+/* Pomėgiai */
+.interests .features-item {
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.interests .features-item:hover {
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent-color), transparent 82%);
+}
+
+/* Atsiliepimai */
+.testimonials .testimonial-item p {
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* Patirtis – datos žymė */
+.resume .resume-item h5 {
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 55%);
+  border-radius: 6px;
+  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+}
+
+/* Paslaugos */
+.services .service-item {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.services .service-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--accent-color), transparent 75%);
+}
+
+/* Atlikti darbai */
+.portfolio .portfolio-content {
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* Kontaktai */
+.contact .info-item {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.contact .php-email-form {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.contact .php-email-form input[type=text],
+.contact .php-email-form input[type=email],
+.contact .php-email-form textarea {
+  border-radius: 6px;
+}
+
+
+
+.scrolled .header {
+  padding: 10px 0;                                                          
+  background-color: rgba(6, 10, 9, 0.88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+
+@media (min-width: 1200px) {
+  .navmenu a {
+    letter-spacing: 0.3px;
+  }
+
+  .navmenu .active:before,
+  .navmenu a:hover:before,
+  .navmenu li:hover>a:before {
+    width: 100%;                                                            
+    height: 3px;                                                            
+    border-radius: 3px;
+  }
+}
+
+
+.skills .progress-bar-wrap {
+  height: 12px;                                                             
+  border-radius: 10px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.skills .progress-bar {
+  height: 12px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--accent-color), black 30%), var(--accent-color));
+}
+
+
+.scroll-top {
+  width: 46px;                                                              
+  height: 46px;
+  border-radius: 12px;                                                      
+  border: 2px solid color-mix(in srgb, var(--accent-color), white 25%);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent-color), transparent 65%);
+}
+
+.scroll-top:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--accent-color), transparent 55%);
+}
