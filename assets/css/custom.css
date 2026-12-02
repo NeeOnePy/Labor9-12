@@ -930,8 +930,194 @@ section.about > .container {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  section.services,
   .about-shapes .shape {
     animation: none;
   }
+}
+
+.contact .php-email-form .form-label {
+  margin-bottom: 6px;
+  font-family: var(--nav-font);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #d8fff3;
+}
+
+.contact .php-email-form input[type=tel],
+.contact .php-email-form input[type=number] {
+  color: var(--default-color);
+  background-color: color-mix(in srgb, var(--background-color), transparent 50%);
+  border-color: color-mix(in srgb, var(--default-color), transparent 80%);
+  font-size: 14px;
+  padding: 10px 15px;
+  box-shadow: none;
+  border-radius: 6px;
+  color-scheme: dark;
+}
+
+.contact .php-email-form input[type=tel]:focus,
+.contact .php-email-form input[type=number]:focus {
+  border-color: var(--accent-color);
+}
+
+.contact .php-email-form input[type=tel]::placeholder,
+.contact .php-email-form input[type=number]::placeholder {
+  color: color-mix(in srgb, var(--default-color), transparent 70%);
+}
+
+.contact .php-email-form .form-subtitle {
+  margin: 10px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  font-size: 1.1rem;
+}
+
+.contact .php-email-form .form-control.field-invalid {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+}
+
+.contact .php-email-form .form-control.field-valid {
+  border-color: var(--accent-color);
+}
+
+.contact .php-email-form .error-text {
+  min-height: 20px;
+  margin-top: 6px;
+  font-size: 0.82rem;
+  color: #f87171;
+}
+
+.contact .php-email-form .form-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.contact .php-email-form button[type=submit]:disabled,
+.contact .php-email-form button[type=submit]:disabled:hover,
+.contact .php-email-form button[type=submit]:disabled:active {
+  background: var(--accent-color);
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.contact .php-email-form .btn-clear {
+  padding: 10px 30px;
+  border: 2px solid color-mix(in srgb, var(--default-color), transparent 70%);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--default-color);
+  font-family: var(--nav-font);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact .php-email-form .btn-clear:hover {
+  border-color: #f87171;
+  color: #f87171;
+  transform: translateY(-2px);
+}
+
+.contact .form-results {
+  margin-top: 30px;
+  padding: 24px 30px;
+  border-radius: 10px;
+  border-left: 4px solid var(--accent-color);
+  background-color: var(--surface-color);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.contact .form-results h4 {
+  margin-bottom: 16px;
+}
+
+.contact .form-results p {
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.contact .form-results .results-average {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.xp-progress-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.xp-progress-header .xp-progress-title {
+  margin-bottom: 0;
+}
+
+.xp-range {
+  font-family: var(--nav-font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}
+
+.xp-bar-fill {
+  transition: width 0.4s ease;
+}
+
+.skill-status-select {
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  font-family: var(--nav-font);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  color-scheme: dark;
+  transition: border-color 0.2s ease;
+}
+
+.skill-status-select:hover,
+.skill-status-select:focus-visible {
+  border-color: currentColor;
+  outline: none;
+}
+
+.skill-status-select option {
+  background-color: var(--surface-color);
+  color: #ffffff;
+}
+
+.kanban-planned .skill-status-select {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+.kanban-learning .skill-status-select {
+  background-color: rgba(59, 130, 246, 0.18);
+  color: #93c5fd;
+}
+
+.kanban-done .skill-status-select {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 82%);
+  color: var(--accent-color);
+}
+
+.kanban-cards:empty::after {
+  content: "Įgūdžių nėra";
+  display: block;
+  padding: 20px 0;
+  text-align: center;
+  font-family: var(--nav-font);
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--default-color), transparent 50%);
 }
