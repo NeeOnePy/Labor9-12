@@ -487,3 +487,451 @@ table tbody tr:hover td {
   background-color: color-mix(in srgb, var(--accent-color), transparent 82%);
   color: #ffffff;
 }
+
+.competence {
+  padding: 40px 0 80px 0;
+}
+
+.competence-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: 14px;
+  background-color: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.info-card > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.info-label {
+  font-family: var(--nav-font);
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+}
+
+.info-value {
+  font-family: var(--nav-font);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.info-xp .info-icon {
+  background-color: rgba(59, 130, 246, 0.18);
+  color: #60a5fa;
+}
+
+.info-level .info-icon {
+  background-color: rgba(168, 85, 247, 0.18);
+  color: #c084fc;
+}
+
+.info-rank .info-icon {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 82%);
+  color: var(--accent-color);
+}
+
+.info-xp {
+  border-left: 4px solid #60a5fa;
+}
+
+.info-level {
+  border-left: 4px solid #c084fc;
+}
+
+.info-rank {
+  border-left: 4px solid var(--accent-color);
+}
+
+.xp-progress {
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  border-radius: 14px;
+  background-color: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+}
+
+.xp-progress-title {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--nav-font);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #d8fff3;
+}
+
+.xp-bar {
+  width: 100%;
+  height: 22px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+
+.xp-bar-fill {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  min-width: 48px;
+  padding-right: 10px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #2563eb, var(--accent-color));
+  font-family: var(--nav-font);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #04110d;
+}
+
+.competence-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 16px;
+  padding: 18px 24px;
+  margin-bottom: 32px;
+  border-radius: 14px;
+  background-color: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--nav-font);
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+}
+
+.stat-item i {
+  font-size: 1.2rem;
+  color: var(--accent-color);
+}
+
+.stat-item strong {
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.kanban-column {
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+  border-radius: 14px;
+  background-color: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.kanban-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 3px solid;
+}
+
+.kanban-header i {
+  font-size: 1.2rem;
+}
+
+.kanban-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.kanban-planned .kanban-header {
+  background-color: rgba(245, 158, 11, 0.12);
+  border-color: #f59e0b;
+}
+
+.kanban-planned .kanban-header i {
+  color: #f59e0b;
+}
+
+.kanban-learning .kanban-header {
+  background-color: rgba(59, 130, 246, 0.12);
+  border-color: #3b82f6;
+}
+
+.kanban-learning .kanban-header i {
+  color: #60a5fa;
+}
+
+.kanban-done .kanban-header {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 88%);
+  border-color: var(--accent-color);
+}
+
+.kanban-done .kanban-header i {
+  color: var(--accent-color);
+}
+
+.kanban-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+}
+
+.skill-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 55%);
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--accent-color), transparent 82%);
+}
+
+.skill-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.kanban-planned .skill-icon {
+  background-color: rgba(245, 158, 11, 0.16);
+  color: #f59e0b;
+}
+
+.kanban-learning .skill-icon {
+  background-color: rgba(59, 130, 246, 0.16);
+  color: #60a5fa;
+}
+
+.kanban-done .skill-icon {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 84%);
+  color: var(--accent-color);
+}
+
+.skill-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.skill-info h5 {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.skill-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.skill-status,
+.skill-xp {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-family: var(--nav-font);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.skill-xp {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+}
+
+.kanban-planned .skill-status {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+.kanban-learning .skill-status {
+  background-color: rgba(59, 130, 246, 0.18);
+  color: #93c5fd;
+}
+
+.kanban-done .skill-status {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 82%);
+  color: var(--accent-color);
+}
+
+@media (max-width: 991px) {
+  .competence-summary,
+  .kanban-board {
+    grid-template-columns: 1fr;
+  }
+
+  .kanban-column {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .competence-stats {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+section.services {
+  background: linear-gradient(-45deg, #060a09, #0b3d33, #12294d, #3b1d5e, #060a09);
+  background-size: 400% 400%;
+  animation: services-gradient 16s ease infinite;
+}
+
+@keyframes services-gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+section.about {
+  position: relative;
+}
+
+section.about > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.about-shapes {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.about-shapes .shape {
+  position: absolute;
+  display: block;
+  opacity: 0.55;
+}
+
+.shape-circle {
+  top: 6%;
+  right: 6%;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-color), #2563eb);
+  animation: shape-float 6s ease-in-out infinite;
+}
+
+.shape-square {
+  bottom: 8%;
+  left: 4%;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  border: 3px solid var(--accent-color);
+  animation: shape-rotate 10s linear infinite;
+}
+
+.shape-triangle {
+  top: 55%;
+  right: 3%;
+  width: 0;
+  height: 0;
+  border-left: 35px solid transparent;
+  border-right: 35px solid transparent;
+  border-bottom: 60px solid #c084fc;
+  animation: shape-scale 4s ease-in-out infinite;
+}
+
+.shape-ring {
+  top: 10%;
+  left: 3%;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 6px dashed #f59e0b;
+  animation: shape-rotate 14s linear infinite reverse;
+}
+
+@keyframes shape-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes shape-scale {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.6);
+  }
+}
+
+@keyframes shape-float {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-30px, 20px);
+  }
+  50% {
+    transform: translate(0, 40px);
+  }
+  75% {
+    transform: translate(30px, 20px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  section.services,
+  .about-shapes .shape {
+    animation: none;
+  }
+}
